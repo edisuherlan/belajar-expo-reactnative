@@ -1,50 +1,83 @@
-# Welcome to your Expo app 👋
+# Aplikasi Expo - Profil Mahasiswa
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Belajar Pemrograman Perangkat Mobile I menggunakan framework EXPO (React Native)
 
-## Get started
+## 📱 Tentang Aplikasi
+
+Aplikasi ini dibuat sebagai pembelajaran pengembangan aplikasi mobile menggunakan Expo dan React Native. Aplikasi menampilkan profil mahasiswa dengan informasi pribadi, hobi, dan keahlian.
+
+## 👨‍💻 Pembuat
+
+**Edi Suherlan**
+- Website: [audhighasu.com](https://audhighasu.com)
+- GitHub: [@edisuherlan](https://github.com/edisuherlan)
+
+## 🚀 Cara Menjalankan Aplikasi
 
 1. Install dependencies
-
    ```bash
    npm install
    ```
 
 2. Start the app
-
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+3. Pilih platform yang ingin Anda gunakan:
+   - **Web**: Tekan `w` untuk membuka di browser
+   - **Android**: Tekan `a` untuk Android emulator/device
+   - **iOS**: Tekan `i` untuk iOS simulator (hanya di Mac)
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 📁 Struktur Proyek
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+app/
+├── (tabs)/
+│   ├── _layout.tsx     # Tab Navigation Layout
+│   ├── index.tsx       # Halaman Home (Profil Singkat)
+│   └── explore.tsx     # Halaman About Me (Informasi Detail)
+├── _layout.tsx         # Root Layout
+└── modal.tsx           # Halaman Modal
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 🎯 Fitur Aplikasi
 
-## Learn more
+- **Tab Navigation**: 2 tab (Home & About Me)
+- **Responsive Design**: Mendukung light/dark mode
+- **Modern Icons**: Ikon custom yang dibuat dengan React Native
+- **Themed Components**: Komponen yang mendukung tema
+- **Detailed Comments**: Kode dengan komentar lengkap untuk pembelajaran
 
-To learn more about developing your project with Expo, look at the following resources:
+## 🛠️ Teknologi yang Digunakan
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- **Expo**: Framework untuk React Native
+- **React Native**: Framework mobile development
+- **TypeScript**: Type-safe JavaScript
+- **Expo Router**: File-based routing system
 
-## Join the community
+## 📚 Belajar Lebih Lanjut
 
-Join our community of developers creating universal apps.
+Untuk mempelajari lebih lanjut tentang Expo dan React Native:
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- [Expo Documentation](https://docs.expo.dev/)
+- [React Native Documentation](https://reactnative.dev/)
+- [Learn Expo Tutorial](https://docs.expo.dev/tutorial/introduction/)
+
+## 🤝 Kontribusi
+
+Jika Anda ingin berkontribusi pada proyek ini, silakan:
+
+1. Fork repository ini
+2. Buat branch fitur baru (`git checkout -b feature/AmazingFeature`)
+3. Commit perubahan Anda (`git commit -m 'Add some AmazingFeature'`)
+4. Push ke branch (`git push origin feature/AmazingFeature`)
+5. Buat Pull Request
+
+## 📄 Lisensi
+
+Proyek ini dibuat untuk tujuan pembelajaran. Silakan gunakan dan modifikasi sesuai kebutuhan.
+
+---
+
+**Happy Coding! 🎉**
